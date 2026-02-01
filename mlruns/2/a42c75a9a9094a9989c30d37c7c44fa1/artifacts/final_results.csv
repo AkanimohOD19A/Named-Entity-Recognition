@@ -1,0 +1,101 @@
+narration,amount,category,confidence,method
+Purchase at Baby Store - Pampers diapers,445.6424690706646,Baby Items,1.0,ml-based
+Pharmacy - Baby lotion and wipes,470.8211821130221,Baby Items,0.3333333333333333,rule-based
+Supermarket - Bread milk eggs,270.2352519951922,Groceries,0.6,rule-based
+Uber ride to downtown,362.6883807798114,Transport,1.0,ml-based
+Doctor consultation fee,98.31925740786971,Healthcare,0.5,rule-based
+Gas station fuel,375.74959353938806,Transport,0.6666666666666666,rule-based
+Unknown merchant XYZ123,275.4869279356759,Transport,0.65,ml-based
+Coffee shop morning coffee,208.2095584951276,Transport,0.65,ml-based
+Gym membership monthly,173.8228020294298,Transport,0.65,ml-based
+Netflix subscription,445.8214577255935,Transport,0.65,ml-based
+Purchase at Baby Store - Pampers diapers,153.2443276836863,Baby Items,1.0,ml-based
+Pharmacy - Baby lotion and wipes,112.83404465001054,Baby Items,0.3333333333333333,rule-based
+Supermarket - Bread milk eggs,491.2174816620032,Groceries,0.6,rule-based
+Uber ride to downtown,190.58343553699373,Transport,1.0,ml-based
+Doctor consultation fee,21.995772187183725,Healthcare,0.5,rule-based
+Gas station fuel,385.1741084965563,Transport,0.6666666666666666,rule-based
+Unknown merchant XYZ123,257.88871421295335,Transport,0.65,ml-based
+Coffee shop morning coffee,489.7116477826818,Transport,0.65,ml-based
+Gym membership monthly,88.04509513101526,Transport,0.65,ml-based
+Netflix subscription,444.2856731066331,Transport,0.65,ml-based
+Purchase at Baby Store - Pampers diapers,175.67357715421323,Baby Items,1.0,ml-based
+Pharmacy - Baby lotion and wipes,305.016941208694,Baby Items,0.3333333333333333,rule-based
+Supermarket - Bread milk eggs,392.686458866612,Groceries,0.6,rule-based
+Uber ride to downtown,443.08768674115134,Transport,1.0,ml-based
+Doctor consultation fee,467.9412339926496,Healthcare,0.5,rule-based
+Gas station fuel,210.5777240201172,Transport,0.6666666666666666,rule-based
+Unknown merchant XYZ123,461.4101257624376,Transport,0.65,ml-based
+Coffee shop morning coffee,127.84994647167544,Transport,0.65,ml-based
+Gym membership monthly,483.3631131075333,Transport,0.65,ml-based
+Netflix subscription,358.3283180119928,Transport,0.65,ml-based
+Purchase at Baby Store - Pampers diapers,348.7873716838296,Baby Items,1.0,ml-based
+Pharmacy - Baby lotion and wipes,85.16654074363677,Baby Items,0.3333333333333333,rule-based
+Supermarket - Bread milk eggs,373.4694736952099,Groceries,0.6,rule-based
+Uber ride to downtown,95.52886915964716,Transport,1.0,ml-based
+Doctor consultation fee,238.6505989701173,Healthcare,0.5,rule-based
+Gas station fuel,286.56612374227586,Transport,0.6666666666666666,rule-based
+Unknown merchant XYZ123,309.6074455112813,Transport,0.65,ml-based
+Coffee shop morning coffee,256.3218392709418,Transport,0.65,ml-based
+Gym membership monthly,253.8396155838768,Transport,0.65,ml-based
+Netflix subscription,114.20407996050044,Transport,0.65,ml-based
+Purchase at Baby Store - Pampers diapers,36.73795971665281,Baby Items,1.0,ml-based
+Pharmacy - Baby lotion and wipes,223.69444245732225,Baby Items,0.3333333333333333,rule-based
+Supermarket - Bread milk eggs,404.9744382729766,Groceries,0.6,rule-based
+Uber ride to downtown,291.5465698235094,Transport,1.0,ml-based
+Doctor consultation fee,427.3603416343896,Healthcare,0.5,rule-based
+Gas station fuel,55.06169970152666,Transport,0.6666666666666666,rule-based
+Unknown merchant XYZ123,286.98588159718685,Transport,0.65,ml-based
+Coffee shop morning coffee,106.22312913116848,Transport,0.65,ml-based
+Gym membership monthly,479.8012822575221,Transport,0.65,ml-based
+Netflix subscription,129.98887796508683,Transport,0.65,ml-based
+Purchase at Baby Store - Pampers diapers,132.13318644263262,Baby Items,1.0,ml-based
+Pharmacy - Baby lotion and wipes,69.87589733328598,Baby Items,0.3333333333333333,rule-based
+Supermarket - Bread milk eggs,69.80665456398239,Groceries,0.6,rule-based
+Uber ride to downtown,173.74326892790074,Transport,1.0,ml-based
+Doctor consultation fee,395.1053246598337,Healthcare,0.5,rule-based
+Gas station fuel,351.73123296502604,Transport,0.6666666666666666,rule-based
+Unknown merchant XYZ123,357.2195111178578,Transport,0.65,ml-based
+Coffee shop morning coffee,221.08273053859088,Transport,0.65,ml-based
+Gym membership monthly,317.96269782543936,Transport,0.65,ml-based
+Netflix subscription,65.60249404500075,Transport,0.65,ml-based
+Purchase at Baby Store - Pampers diapers,383.23176909581446,Baby Items,1.0,ml-based
+Pharmacy - Baby lotion and wipes,240.61757381492416,Baby Items,0.3333333333333333,rule-based
+Supermarket - Bread milk eggs,116.87383639604175,Groceries,0.6,rule-based
+Uber ride to downtown,217.011129411056,Transport,1.0,ml-based
+Doctor consultation fee,337.42391639970344,Healthcare,0.5,rule-based
+Gas station fuel,407.79724588981895,Transport,0.6666666666666666,rule-based
+Unknown merchant XYZ123,140.74642939283473,Transport,0.65,ml-based
+Coffee shop morning coffee,63.49915394968952,Transport,0.65,ml-based
+Gym membership monthly,458.32192140637136,Transport,0.65,ml-based
+Netflix subscription,190.9876835951092,Transport,0.65,ml-based
+Purchase at Baby Store - Pampers diapers,323.63290123854745,Baby Items,1.0,ml-based
+Pharmacy - Baby lotion and wipes,389.45716027480336,Baby Items,0.3333333333333333,rule-based
+Supermarket - Bread milk eggs,233.15904720663536,Groceries,0.6,rule-based
+Uber ride to downtown,104.084047403906,Transport,1.0,ml-based
+Doctor consultation fee,109.5529219239053,Healthcare,0.5,rule-based
+Gas station fuel,433.4169605915992,Transport,0.6666666666666666,rule-based
+Unknown merchant XYZ123,53.87215680647094,Transport,0.65,ml-based
+Coffee shop morning coffee,126.59601525954008,Transport,0.65,ml-based
+Gym membership monthly,494.6462960517306,Transport,0.65,ml-based
+Netflix subscription,154.50172400277802,Transport,0.65,ml-based
+Purchase at Baby Store - Pampers diapers,257.13323241014336,Baby Items,1.0,ml-based
+Pharmacy - Baby lotion and wipes,459.5999417357076,Baby Items,0.3333333333333333,rule-based
+Supermarket - Bread milk eggs,458.93537905470976,Groceries,0.6,rule-based
+Uber ride to downtown,138.8378018227544,Transport,1.0,ml-based
+Doctor consultation fee,102.57885098265923,Healthcare,0.5,rule-based
+Gas station fuel,316.5787646364764,Transport,0.6666666666666666,rule-based
+Unknown merchant XYZ123,53.438736471740825,Transport,0.65,ml-based
+Coffee shop morning coffee,344.15305755055795,Transport,0.65,ml-based
+Gym membership monthly,309.7904389660873,Transport,0.65,ml-based
+Netflix subscription,342.65828534177814,Transport,0.65,ml-based
+Purchase at Baby Store - Pampers diapers,471.3365083208466,Baby Items,1.0,ml-based
+Pharmacy - Baby lotion and wipes,47.60700284224855,Baby Items,0.3333333333333333,rule-based
+Supermarket - Bread milk eggs,320.9803532315384,Groceries,0.6,rule-based
+Uber ride to downtown,145.17606445226147,Transport,1.0,ml-based
+Doctor consultation fee,145.19879783617384,Healthcare,0.5,rule-based
+Gas station fuel,466.6487957015784,Transport,0.6666666666666666,rule-based
+Unknown merchant XYZ123,348.441359671647,Transport,0.65,ml-based
+Coffee shop morning coffee,422.9097292632772,Transport,0.65,ml-based
+Gym membership monthly,289.0607352622438,Transport,0.65,ml-based
+Netflix subscription,24.10025589184244,Transport,0.65,ml-based
