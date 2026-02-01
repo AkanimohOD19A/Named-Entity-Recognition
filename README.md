@@ -95,22 +95,22 @@ Raw Text → Rule-Based Filter → ML Classifier → Cluster Discovery → Human
                      │
                      ▼
 ┌─────────────────────────────────────────────────────────────┐
-│              R: Data Preparation Layer                       │
+│              R: Data Preparation Layer                      │
 │  • Text normalization  • Feature engineering                │
-│  • Data validation     • Exploratory analysis                │
+│  • Data validation     • Exploratory analysis               │
 └────────────────────┬────────────────────────────────────────┘
                      │
                      ▼
 ┌─────────────────────────────────────────────────────────────┐
-│         Python: NER Classification Engine                    │
-│  ┌──────────────────┐  ┌──────────────────┐                │
-│  │  Rule-Based NER  │→ │  ML Classifier   │                │
-│  │  YAML Keywords   │  │  Random Forest   │                │
-│  └──────────────────┘  └──────────────────┘                │
-│              ↓                                               │
-│  ┌──────────────────────────────────────────┐              │
-│  │   DBSCAN Category Discovery              │              │
-│  └──────────────────────────────────────────┘              │
+│         Python: NER Classification Engine                   │
+│  ┌──────────────────┐  ┌──────────────────┐                 │
+│  │  Rule-Based NER  │→ │  ML Classifier   │                 │
+│  │  YAML Keywords   │  │  Random Forest   │                 │
+│  └──────────────────┘  └──────────────────┘                 │
+│              ↓                                              │
+│  ┌──────────────────────────────────────────┐               │
+│  │   DBSCAN Category Discovery              │               │
+│  └──────────────────────────────────────────┘               │
 └────────────────────┬────────────────────────────────────────┘
                      │
                      ▼
