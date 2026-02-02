@@ -137,8 +137,8 @@ Raw Text → Rule-Based Filter → ML Classifier → Cluster Discovery → Human
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/yourusername/Local_NER.git
-cd Local_NER
+git clone https://github.com/AkanimohOD19A/Named-Entity-Recognition
+cd Named-Entity-Recognition
 
 # 2. Create virtual environment
 python -m venv venv
@@ -243,7 +243,7 @@ install.packages(c(
 
 # Configure Python for Reticulate
 library(reticulate)
-use_virtualenv("~/PycharmProjects/Local_NER/venv", required = TRUE)
+use_virtualenv("~/PycharmProjects/Named-Entity-Recognition/venv", required = TRUE)
 ```
 
 ### MLflow & ZenML Setup
@@ -261,7 +261,7 @@ zenml stack describe default
 
 ---
 
-## 🎮 Usage
+## Usage
 
 ### Basic Classification
 
