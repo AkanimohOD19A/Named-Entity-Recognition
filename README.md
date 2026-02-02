@@ -957,8 +957,8 @@ We welcome contributions! Here's how to get started:
 
 ```bash
 # Fork and clone
-git clone https://github.com/yourusername/Local_NER.git
-cd Local_NER
+git clone https://github.com/AkanimohOD19A/Named-Entity-Recognition
+cd Named-Entity-Recognition
 
 # Create branch
 git checkout -b feature/your-feature-name
